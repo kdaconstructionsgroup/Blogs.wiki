@@ -1,4 +1,4 @@
-Building a luxury home is more than just constructing a house—it’s about creating a personalised space that reflects lifestyle, comfort, and long-term value. In Canberra, demand for premium homes continues to grow as homeowners look for modern designs, energy efficiency, and high-end finishes. Whether you are planning your dream residence or exploring options with [luxury house building Taylor, Canberra](https://kdaconstructiongroup.com.au/luxury-building/), understanding current trends and costs is essential before starting the journey.
+Building a luxury home is more than just constructing a house—it’s about creating a personalised space that reflects lifestyle, comfort, and long-term value. In Canberra, demand for premium homes continues to grow as homeowners look for modern designs, energy efficiency, and high-end finishes. Whether you are planning your dream residence or exploring options with [luxury house building Taylor, Canberra](https://kdaconstructiongroup.com.au/luxury-building/) understanding current trends and costs is essential before starting the journey.
 
 ## The Rise of Luxury Living in Canberra
 
