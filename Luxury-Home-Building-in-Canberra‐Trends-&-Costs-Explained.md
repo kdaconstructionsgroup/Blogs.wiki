@@ -6,6 +6,8 @@ Canberra has become a hotspot for sophisticated residential development. With sp
 
 Working with [Custom Home Builders Canberra](https://kdaconstructiongroup.com.au/all-type-of-construction/) allows homeowners to design spaces that align with their vision, whether that includes open-plan layouts, smart technology, or premium outdoor areas. Unlike standard builds, luxury homes focus on individuality and attention to detail.
 
+![Luxury House Building in Taylor, Canberra](https://pin.it/7Dq48HfkB)
+
 **Key Trends in Luxury Home Design**
 
 Luxury home design continues to evolve, combining aesthetics with functionality. Here are some of the most popular trends shaping high-end homes in Canberra.
